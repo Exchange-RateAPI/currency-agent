@@ -5,9 +5,9 @@
 [![CI](https://github.com/Exchange-RateAPI/currency-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/Exchange-RateAPI/currency-agent/actions/workflows/ci.yml)
 [![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)](https://www.python.org/)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Powered by Exchange-RateAPI](https://img.shields.io/badge/Powered%20by-Exchange--RateAPI-blueviolet.svg)](https://exchange-rateapi.com)
+[![Powered by Exchange-RateAPI](https://img.shields.io/badge/Powered%20by-Exchange--RateAPI-blueviolet.svg)](https://allratestoday.com)
 
-A currency conversion AI agent demonstrating **A2A + ADK + MCP** working together, powered by the [Exchange-RateAPI](https://exchange-rateapi.com) exchange rate API.
+A currency conversion AI agent demonstrating **A2A + ADK + MCP** working together, powered by the [Exchange-RateAPI](https://allratestoday.com) exchange rate API.
 
 It uses the **Agent2Agent (A2A) Python SDK** ([`a2a-sdk`](https://github.com/a2aproject/a2a-python)), Google's **Agent Development Kit** ([`google-adk`](https://github.com/google/adk-python)), and a [FastMCP](https://github.com/jlowin/fastmcp) server that exposes live, historical, and reference exchange rate data from Exchange-RateAPI.
 
@@ -163,7 +163,7 @@ If you just want exchange rate tools in your MCP client (without ADK/A2A), use t
 
 ## About Exchange-RateAPI
 
-[Exchange-RateAPI](https://exchange-rateapi.com) is a fast, developer-friendly exchange rate API with live and historical rates, a generous free tier, and official SDKs for [JavaScript](https://github.com/Exchange-RateAPI/exchange-rateapi-js), [Python](https://github.com/Exchange-RateAPI/exchange-rateapi-python), [PHP](https://github.com/Exchange-RateAPI/exchange-rateapi-php), and [Rust](https://github.com/Exchange-RateAPI/exchange-rateapi-rust), plus an [MCP server](https://github.com/Exchange-RateAPI/mcp-server).
+[Exchange-RateAPI](https://allratestoday.com) is a fast, developer-friendly exchange rate API with live and historical rates, a generous free tier, and official SDKs for [JavaScript](https://github.com/Exchange-RateAPI/exchange-rateapi-js), [Python](https://github.com/Exchange-RateAPI/exchange-rateapi-python), [PHP](https://github.com/Exchange-RateAPI/exchange-rateapi-php), and [Rust](https://github.com/Exchange-RateAPI/exchange-rateapi-rust), plus an [MCP server](https://github.com/Exchange-RateAPI/mcp-server).
 
 ## Acknowledgements
 
