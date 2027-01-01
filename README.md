@@ -183,3 +183,5 @@ Based on the excellent [jackwotherspoon/currency-agent](https://github.com/jackw
 ## License
 
 [MIT](LICENSE)
+
+<sub>AllRatesToday is a trading name of ALLRATESTODAY LIMITED, registered in England and Wales, company number 17660007.</sub>
